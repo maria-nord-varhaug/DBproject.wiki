@@ -25,6 +25,7 @@ If you think the code you have written is fully working, and you are finished wi
 3. If there are no merge conflicts we can merge the branches together. I think it's good to let someone else look over your code and merge the pull request, just to make sure all is ok
     * To see all pull requests, click 'pull requests'...
 4. If the branch has been merged with master, and you don't think you will be working on it again, I think it's smart to delete it to avoid having too many branches visible. 
+    * Click "Delete Branch" after the merging is complete
 
 ## Why should we do this
 * Just do it
