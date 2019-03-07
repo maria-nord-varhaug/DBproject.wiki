@@ -1,4 +1,4 @@
-## Dokumentasjonen skal inneholde: 
+## Skal inneholde: 
 * En oversikt over hvilke klasser som finnes i programmet deres og en tilhørende beskrivelse av hvilken oppgave hver klasse løser.
 * En oversikt over hvilke use cases som er løst og hvordan de er realisert i programmet.
 Usecasene er: 
