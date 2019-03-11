@@ -1,5 +1,5 @@
-# Hva gjør DBConn?
+## Hva gjør DBConn?
 
-# Hva gjør ActiveDomainObject?
+## Hva gjør ActiveDomainObject?
 
-# Hvorfor vil vi bruke dette i klasser?
+## Hvorfor vil vi bruke dette i klasser?
