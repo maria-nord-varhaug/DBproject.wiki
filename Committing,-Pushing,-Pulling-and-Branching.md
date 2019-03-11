@@ -21,6 +21,7 @@ First and foremost, make sure you are in master, and pull from the repository to
 If you think the code you have written is fully working, and you are finished with what you were doing, it's time to merge into master. You do this by creating pull requests.
 1. On GitHub in the repository, there should be a page called 'pull requests'. Click this. The name of the branch you pushed should lie there, as well as a green button called "compare and pull request". Click this. 
     * Alternatively, click "New pull request" to create a new pull request 
+        * I don't know how this works, but I think you need to choose the branch you want to merge
 2. This will take you to a page that lets you open pull requests. Here you should write what changes you have done, maybe also why you have made them, and then create (or was it open?) pull request
 3. If there are no merge conflicts we can merge the branches together. I think it's good to let someone else look over your code and merge the pull request, just to make sure all is ok
     * To see all pull requests, click 'pull requests'...
