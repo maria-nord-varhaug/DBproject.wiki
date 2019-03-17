@@ -10,12 +10,5 @@ Når vi har dette på plass, har vi en kobling til databasen. Denne _gjør_ abso
 [Denne tråden fra stackoverflow](https://stackoverflow.com/questions/2839321/connect-java-to-a-mysql-database) hjalp veldig på forståelse og oppkobling
 
 ## Hva gjør ActiveDomainObject?
-Kort fortalt, _ingenting_ i seg selv. Se på det som et interface som forteller hvilke metoder vi må ha i andre klasser. Vi har metodene
-* initialize()
-* refresh()
-* save() 
-
-De andre klassene vi skriver kommer til å arve fra ActiveDomainObject og må implementere disse metodene. Se blackboardeksempler eller Testerino i test/connection branchen, for jeg vet ikke helt hvordan de fungerer. 
 
 ## Hvordan skriver vi til og henter fra databasen?
-Slik de har satt det opp på blackboard, har de en klasse som heter _noe_Ctrl.java. Denne står for selve det å skrive til og hente inn info fra databasen (????). Ctrl-klassen arver fra DBConn, slik at den får med seg den ene connect()-metoden idk. Igjen, tror branchen test/connection beskriver ganske greit hvordan ting fungerer
